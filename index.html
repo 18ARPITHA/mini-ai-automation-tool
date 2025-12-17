@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Mini AI Automation Tool</title>
+</head>
+<body>
+
+<h2>Mini AI Automation Tool</h2>
+
+<textarea id="userText" rows="6" cols="60" placeholder="Enter your text here"></textarea>
+<br><br>
+
+<select id="action">
+    <option value="summarize">Summarize Text</option>
+    <option value="reply">Generate Reply</option>
+    <option value="bullets">Convert to Bullet Points</option>
+</select>
+<br><br>
+
+<button onclick="sendData()">Submit</button>
+
+<p id="loading"></p>
+<pre id="output"></pre>
+
+<script src="script.js"></script>
+
+</body>
+</html>
